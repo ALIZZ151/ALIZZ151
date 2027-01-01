@@ -1,23 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="354" height="508" viewBox="0 0 354 508" role="img" aria-labelledby="title desc">
-<title id="title">Teknologi dan tools yang gw pakai</title>
-<desc id="desc">Frontend — HTML5, CSS3, JavaScript, Tailwind CSS. Backend &amp; Database — PHP, Python, Node.js, MySQL, Supabase. Deployment — Vercel, Netlify, Cloudflare. Tools — Git, GitHub, VS Code, Termux, Linux.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="196" viewBox="0 0 354 196" role="img" aria-labelledby="title desc">
+<title id="title">Teknologi yang gw ulik</title>
+<desc id="desc">Frontend — HTML5, JavaScript, CSS3, Tailwind CSS. Backend &amp; Database — PHP, Python, Node.js, MySQL, Supabase. Deployment — Vercel, Netlify, Cloudflare. Tools — Git, GitHub, Linux, VS Code, Termux.</desc>
 <defs>
-<linearGradient id="bg0"><stop stop-color="#252552"/><stop offset=".6" stop-color="#151831"/><stop offset="1" stop-color="#12152e"/></linearGradient>
-<radialGradient id="glow0"><stop stop-color="#71F4DF" stop-opacity=".19"/><stop offset="1" stop-color="#71F4DF" stop-opacity="0"/></radialGradient>
-<linearGradient id="bg1"><stop stop-color="#332156"/><stop offset=".6" stop-color="#151831"/><stop offset="1" stop-color="#12152e"/></linearGradient>
-<radialGradient id="glow1"><stop stop-color="#C4ABFF" stop-opacity=".19"/><stop offset="1" stop-color="#C4ABFF" stop-opacity="0"/></radialGradient>
-<linearGradient id="bg2"><stop stop-color="#372240"/><stop offset=".6" stop-color="#151831"/><stop offset="1" stop-color="#12152e"/></linearGradient>
-<radialGradient id="glow2"><stop stop-color="#FFBD85" stop-opacity=".19"/><stop offset="1" stop-color="#FFBD85" stop-opacity="0"/></radialGradient>
-<linearGradient id="bg3"><stop stop-color="#3A1F46"/><stop offset=".6" stop-color="#151831"/><stop offset="1" stop-color="#12152e"/></linearGradient>
-<radialGradient id="glow3"><stop stop-color="#FF9AB8" stop-opacity=".19"/><stop offset="1" stop-color="#FF9AB8" stop-opacity="0"/></radialGradient>
+<radialGradient id="bg0" cx="0" cy="0" r="115%">
+ <stop stop-color="#252552"/><stop offset=".77" stop-color="#161830"/><stop offset="1" stop-color="#14162e"/>
+</radialGradient>
+<radialGradient id="bg1" cx="0" cy="0" r="115%">
+ <stop stop-color="#332156"/><stop offset=".77" stop-color="#161830"/><stop offset="1" stop-color="#14162e"/>
+</radialGradient>
+<radialGradient id="bg2" cx="0" cy="0" r="115%">
+ <stop stop-color="#372240"/><stop offset=".77" stop-color="#161830"/><stop offset="1" stop-color="#14162e"/>
+</radialGradient>
+<radialGradient id="bg3" cx="0" cy="0" r="115%">
+ <stop stop-color="#3A1F46"/><stop offset=".77" stop-color="#161830"/><stop offset="1" stop-color="#14162e"/>
+</radialGradient>
 </defs>
 <g transform="translate(0 0)">
-  <rect x=".75" y=".75" width="352.5" height="116.5" rx="13" fill="url(#bg0)" stroke="#413F6B" stroke-width="1.5"/>
-  <circle cx="53" cy="59" r="52" fill="url(#glow0)"/>
+  <rect x=".5" y=".5" width="172" height="93" rx="10" fill="url(#bg0)" stroke="#423F69"/>
   <g shape-rendering="crispEdges">
-    <path fill="#71F4DF" d="M19 24h2v3h3v2h-3v3h-2v-3h-3v-2h3zM85 83h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
-    <path opacity=".7" fill="#F6D8FF" d="M30 17h2v2h-2zM21 81h3v3h-3zM72 94h2v2h-2zM83 19h3v3h-3zM89 38h2v2h-2z"/>
-    <g transform="translate(17 23) scale(3)">
+    <path fill="#71F4DF" d="M8 10h1v2h2v1H9v2H8v-2H6v-1h2zM36 29h2v2h-2z"/>
+    <g transform="translate(10 8) scale(1.125)">
  <path fill="#080F2D" d="M2 4H22V5H23V20H22V21H2V20H1V5H2Z" />
  <path fill="#378DAD" d="M2 5H22V20H2Z" />
  <path fill="#94F6EE" d="M2 5H22V18H21V19H2Z" />
@@ -30,18 +32,16 @@
     </g>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Liberation Sans, sans-serif">
-    <text x="106" y="36" fill="#71F4DF" font-size="19" font-weight="700">Frontend</text>
-    <text x="106" y="65" fill="#F1F1FF" font-size="16">HTML5<tspan dx="7" fill="#71F4DF" font-size="13">•</tspan><tspan dx="7">CSS3</tspan></text>
-    <text x="106" y="89" fill="#F1F1FF" font-size="16">JavaScript<tspan dx="7" fill="#71F4DF" font-size="13">•</tspan><tspan dx="7">Tailwind CSS</tspan></text>
+    <text x="43" y="26.5" font-size="15" font-weight="700" fill="#71F4DF">Frontend</text>
+    <text x="12" y="55" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">HTML5<tspan fill="#71F4DF" dx="4" font-size="11">•</tspan><tspan dx="4">JavaScript</tspan></text>
+    <text x="12" y="75" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">CSS3<tspan fill="#71F4DF" dx="4" font-size="11">•</tspan><tspan dx="4">Tailwind CSS</tspan></text>
   </g>
 </g>
-<g transform="translate(0 130)">
-  <rect x=".75" y=".75" width="352.5" height="116.5" rx="13" fill="url(#bg1)" stroke="#413F6B" stroke-width="1.5"/>
-  <circle cx="53" cy="59" r="52" fill="url(#glow1)"/>
+<g transform="translate(181 0)">
+  <rect x=".5" y=".5" width="172" height="93" rx="10" fill="url(#bg1)" stroke="#423F69"/>
   <g shape-rendering="crispEdges">
-    <path fill="#C4ABFF" d="M19 24h2v3h3v2h-3v3h-2v-3h-3v-2h3zM85 83h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
-    <path opacity=".7" fill="#F6D8FF" d="M30 17h2v2h-2zM21 81h3v3h-3zM72 94h2v2h-2zM83 19h3v3h-3zM89 38h2v2h-2z"/>
-    <g transform="translate(17 23) scale(3)">
+    <path fill="#C4ABFF" d="M8 10h1v2h2v1H9v2H8v-2H6v-1h2zM36 29h2v2h-2z"/>
+    <g transform="translate(10 8) scale(1.125)">
  <path fill="#0F112D" d="M7 2H17V3H20V4H21V20H20V21H17V22H7V21H4V20H3V4H4V3H7Z"/>
  <path fill="#5851A7" d="M4 5H20V19H18V20H16V21H8V20H6V19H4Z"/>
  <path fill="#9473D5" d="M4 5H16V21H8V20H6V19H4Z"/>
@@ -54,18 +54,16 @@
     </g>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Liberation Sans, sans-serif">
-    <text x="106" y="36" fill="#C4ABFF" font-size="19" font-weight="700">Backend &amp; Database</text>
-    <text x="106" y="65" fill="#F1F1FF" font-size="16">PHP<tspan dx="7" fill="#C4ABFF" font-size="13">•</tspan><tspan dx="7">Python</tspan><tspan dx="7" fill="#C4ABFF" font-size="13">•</tspan><tspan dx="7">Node.js</tspan></text>
-    <text x="106" y="89" fill="#F1F1FF" font-size="16">MySQL<tspan dx="7" fill="#C4ABFF" font-size="13">•</tspan><tspan dx="7">Supabase</tspan></text>
+    <text x="43" y="26.5" font-size="15" font-weight="700" fill="#C4ABFF">Backend &amp; DB</text>
+    <text x="12" y="55" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">PHP<tspan fill="#C4ABFF" dx="4" font-size="11">•</tspan><tspan dx="4">Python</tspan><tspan fill="#C4ABFF" dx="4" font-size="11">•</tspan><tspan dx="4">Node.js</tspan></text>
+    <text x="12" y="75" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">MySQL<tspan fill="#C4ABFF" dx="4" font-size="11">•</tspan><tspan dx="4">Supabase</tspan></text>
   </g>
 </g>
-<g transform="translate(0 260)">
-  <rect x=".75" y=".75" width="352.5" height="116.5" rx="13" fill="url(#bg2)" stroke="#413F6B" stroke-width="1.5"/>
-  <circle cx="53" cy="59" r="52" fill="url(#glow2)"/>
+<g transform="translate(0 102)">
+  <rect x=".5" y=".5" width="172" height="93" rx="10" fill="url(#bg2)" stroke="#423F69"/>
   <g shape-rendering="crispEdges">
-    <path fill="#FFBD85" d="M19 24h2v3h3v2h-3v3h-2v-3h-3v-2h3zM85 83h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
-    <path opacity=".7" fill="#F6D8FF" d="M30 17h2v2h-2zM21 81h3v3h-3zM72 94h2v2h-2zM83 19h3v3h-3zM89 38h2v2h-2z"/>
-    <g transform="translate(17 23) scale(3)">
+    <path fill="#FFBD85" d="M8 10h1v2h2v1H9v2H8v-2H6v-1h2zM36 29h2v2h-2z"/>
+    <g transform="translate(10 8) scale(1.125)">
  <path fill="#141330" d="M3 18H4V15H5V14H7V11H3V9H5V7H7V6H11V5H13V4H15V3H18V2H23V9H22V11H21V13H20V15H18V17H17V19H16V20H15V21H13V17H11V18H9V20H7V21H4V22H2V19H3Z" />
  <path fill="#DD4A69" d="M5 10V9H6V8H8V7H12V9H9V10ZM14 15H17V18H16V19H14Z"/>
  <path fill="#F68762" d="M4 17H5V15H7V14H10V16H9V18H7V19H5V20H3V19H4Z"/>
@@ -78,18 +76,16 @@
     </g>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Liberation Sans, sans-serif">
-    <text x="106" y="36" fill="#FFBD85" font-size="19" font-weight="700">Deployment</text>
-    <text x="106" y="65" fill="#F1F1FF" font-size="16">Vercel<tspan dx="7" fill="#FFBD85" font-size="13">•</tspan><tspan dx="7">Netlify</tspan></text>
-    <text x="106" y="89" fill="#F1F1FF" font-size="16">Cloudflare</text>
+    <text x="43" y="26.5" font-size="15" font-weight="700" fill="#FFBD85">Deployment</text>
+    <text x="12" y="55" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">Vercel<tspan fill="#FFBD85" dx="4" font-size="11">•</tspan><tspan dx="4">Netlify</tspan></text>
+    <text x="12" y="75" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">Cloudflare</text>
   </g>
 </g>
-<g transform="translate(0 390)">
-  <rect x=".75" y=".75" width="352.5" height="116.5" rx="13" fill="url(#bg3)" stroke="#413F6B" stroke-width="1.5"/>
-  <circle cx="53" cy="59" r="52" fill="url(#glow3)"/>
+<g transform="translate(181 102)">
+  <rect x=".5" y=".5" width="172" height="93" rx="10" fill="url(#bg3)" stroke="#423F69"/>
   <g shape-rendering="crispEdges">
-    <path fill="#FF9AB8" d="M19 24h2v3h3v2h-3v3h-2v-3h-3v-2h3zM85 83h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
-    <path opacity=".7" fill="#F6D8FF" d="M30 17h2v2h-2zM21 81h3v3h-3zM72 94h2v2h-2zM83 19h3v3h-3zM89 38h2v2h-2z"/>
-    <g transform="translate(17 23) scale(3)">
+    <path fill="#FF9AB8" d="M8 10h1v2h2v1H9v2H8v-2H6v-1h2zM36 29h2v2h-2z"/>
+    <g transform="translate(10 8) scale(1.125)">
  <path fill="#10102D" d="M5 7H9V6H10V4H14V5H15V6H16V7H20V8H22V20H21V21H3V20H2V8H5Z"/>
  <path fill="#B55081" d="M8 8V5H9V4H15V5H16V8H14V6H10V8Z"/>
  <path fill="#8C4175" d="M3 9H21V20H3Z"/>
@@ -106,9 +102,9 @@
     </g>
   </g>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Liberation Sans, sans-serif">
-    <text x="106" y="36" fill="#FF9AB8" font-size="19" font-weight="700">Tools</text>
-    <text x="106" y="65" fill="#F1F1FF" font-size="16">Git<tspan dx="7" fill="#FF9AB8" font-size="13">•</tspan><tspan dx="7">GitHub</tspan><tspan dx="7" fill="#FF9AB8" font-size="13">•</tspan><tspan dx="7">VS Code</tspan></text>
-    <text x="106" y="89" fill="#F1F1FF" font-size="16">Termux<tspan dx="7" fill="#FF9AB8" font-size="13">•</tspan><tspan dx="7">Linux</tspan></text>
+    <text x="43" y="26.5" font-size="15" font-weight="700" fill="#FF9AB8">Tools</text>
+    <text x="12" y="55" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">Git<tspan fill="#FF9AB8" dx="4" font-size="11">•</tspan><tspan dx="4">GitHub</tspan><tspan fill="#FF9AB8" dx="4" font-size="11">•</tspan><tspan dx="4">Linux</tspan></text>
+    <text x="12" y="75" fill="#EDF0FF" font-size="13.5" letter-spacing="-.16">VS Code<tspan fill="#FF9AB8" dx="4" font-size="11">•</tspan><tspan dx="4">Termux</tspan></text>
   </g>
 </g>
 </svg>

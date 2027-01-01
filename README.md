@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  <img src="./assets/header.svg" width="600" alt="ALIZZ151. Hai, kenalin nama gw Alizz. Otodidak, Tech Enthusiast" />
+</div>
 
-<!--
-**ALIZZ151/ALIZZ151** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="./assets/about.svg" width="600" alt="Tentang Gw: belajar teknologi dan ngoding secara otodidak pakai apa yang ada. Sekarang: nyoba dan benerin error. Target: tiap hari belajar hal baru. Prinsip: pelan-pelan, yang penting terus berkembang" />
+</div>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="./assets/stack.svg" width="600" alt="HTML5, CSS3, JavaScript, Tailwind CSS, PHP, Python, Node.js, MySQL, Supabase, Vercel, Netlify, Cloudflare, Git, GitHub, VS Code, Termux, Linux" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Statistik GitHub -->
+### 📊 Statistik GitHub
+
+<div align="center">
+  <img width="420" src="https://github-readme-stats.vercel.app/api?username=ALIZZ151&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALIZZ151&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+</div>
+
+<br/>
+
+<!-- Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
+</div>
